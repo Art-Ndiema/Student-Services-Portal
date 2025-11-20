@@ -27,17 +27,20 @@ A web-based Student Services Portal built with Node.js and Express.js.
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/YOUR_USERNAME/SSP.git
    cd SSP
    ```
 
 2. Install dependencies:
+
    ```bash
    npm install
    ```
 
 3. Start the server:
+
    ```bash
    node server/index.js
    ```
